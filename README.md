@@ -2,7 +2,7 @@
 
 I'm a backend and database engineer focused on schema design, migrations, multi-tenancy, transactions, and the data access layers that talk to them. Most of my work is PostgreSQL, Python, TypeScript, AWS, and Terraform. I use AI as a force multiplier for my engineering judgment: I own the architecture and design, and I verify what it produces the way I'd review a teammate's code.
 
-My resume and writing are at [lizstanley.com](https://lizstanley.com) ([resume](https://lizstanley.com/resume/)).
+I write about what I build at [lizstanley.com](https://lizstanley.com).
 
 I've also been the compiler for the [Bloomington, MN Christmas Bird Count](https://www.bloomingtoncbc.org/) since 2020. It's a complex circle with 24 areas and 80+ observers, so a lot of what I build outside of work solves real problems for it and for Minnesota birding.
 
