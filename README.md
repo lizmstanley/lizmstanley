@@ -1,8 +1,10 @@
 ## Hi, I'm Liz.
 
-I'm a backend and database engineer with 15+ years of experience owning architecture, schema design, migrations, multi-tenancy, transactions, and the data access layers that talk to them. Most of my work is PostgreSQL, Python, TypeScript, AWS, and Terraform. I care deeply about strong engineering standards, clear system boundaries, and building teams that ship reliable software without cutting corners. I use AI as a force multiplier for engineering judgment: I own the architecture and design, and I verify what it produces the way I'd review a teammate's code.
+I'm a backend and database engineer with 15+ years of experience working in that gray area between backend software engineering, infrastructure, and DBA work: owning architecture, schema design, migrations, multi-tenancy, transactions, and the data access layers and cloud plumbing around them. Most of my work is PostgreSQL, Python, TypeScript, AWS, and Terraform. I enjoy startups and working with data, especially where it intersects with things I care about outside of work — both deep analysis and detective work to track down root causes and fix existing systems, and greenfield development taking something from 0 to 100.
 
-I write about architecture, data engineering, and building software with AI at [lizstanley.com](https://lizstanley.com).
+I care deeply about strong engineering standards, clear system boundaries, and building teams that ship reliable software without cutting corners. I use AI as a force multiplier for engineering judgment: I own the architecture and design, and I verify what it produces the way I'd review a teammate's code.
+
+My day-job commits live on a separate work GitHub account ([@hrx-liz](https://github.com/hrx-liz)); this profile has my public libraries, standalone examples of production patterns, and personal projects. I write about architecture, data engineering, and building software with AI at [lizstanley.com](https://lizstanley.com).
 
 I've also been the compiler for the [Bloomington, MN Christmas Bird Count](https://www.bloomingtoncbc.org/) since 2020. It's a complex circle with 24 areas and 80+ observers, so a lot of what I build outside of work solves real problems for it and for Minnesota birding.
 
